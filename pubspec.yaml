@@ -35,7 +35,7 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   shared_preferences: any
-  fluttertoast: any
+  fluttertoast: 8.2.8
   http: ^1.7.0
   flutter_local_notifications: any
 
