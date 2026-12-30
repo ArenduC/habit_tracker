@@ -87,4 +87,4 @@
    - *Why:* Enhances targeted communication and user engagement.
 ```[cite: 10, 11, 12]
 
-Once it's committed in `habit_tracker`, scroll through the rendered file and save your 8 screenshots using the exact filenames listed in the previous message[cite: 10, 11, 12].
+
