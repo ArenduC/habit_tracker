@@ -85,6 +85,6 @@
 4. As an admin, I want to send notifications to specific user groups so that I can target them with relevant information.
    - *Example:* An admin sends a notification about a new 30-day challenge to users who completed a beginner habit streak.
    - *Why:* Enhances targeted communication and user engagement.
-```[cite: 10, 11, 12]
+
 
 
